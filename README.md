@@ -24,7 +24,7 @@ Open <http://127.0.0.1:8080/>. To choose a different JSON path or port:
 The checkout form includes a date picker (future dates are rejected). The Books and Members tables can be collapsed, and each table has a search box that scans all displayed columns with previous/next match buttons.
 
 ```powershell
-python web_app.py --data path\to\library.json --port 8000
+python web_app.py --data path\to\library.json --port 8080
 ```
 
 The server binds to localhost by default. Stop it with Ctrl+C.
