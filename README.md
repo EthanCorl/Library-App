@@ -29,6 +29,25 @@ python web_app.py --data path\to\library.json --port 8080
 
 The server binds to localhost by default. Stop it with Ctrl+C.
 
+## Desktop window
+
+Run the native Tkinter interface without starting a web server:
+
+```powershell
+python desktop_app.py
+```
+
+It uses the same `Library` model and JSON format. The desktop app reads and updates `library_data.json` beside the script; when packaged as an executable, it reads and updates the JSON file beside the executable.
+
+To build a Windows executable, install PyInstaller on Windows and run:
+
+```powershell
+python -m pip install pyinstaller
+pyinstaller --onefile --windowed --name LibraryManagementSystem desktop_app.py
+```
+
+Copy `library_data.json` beside `dist\LibraryManagementSystem.exe` before launching if you want to start with the current catalog. If no data file is present, it is created after the first successful change.
+
 ## Demonstration and verification
 
 Run the required operation walkthrough using temporary data, which is removed when the demonstration finishes:
